@@ -1,4 +1,4 @@
-from my_detection_pipeline import GStreamerDetectionApp
+from org_pipeline import GStreamerDetectionApp
 from hailo_apps.hailo_app_python.core.gstreamer.gstreamer_app import app_callback_class
 from gi.repository import Gst, GLib
 from hailo_apps.hailo_app_python.core.common.buffer_utils import get_caps_from_pad, get_numpy_from_buffer
@@ -73,7 +73,7 @@ def app_callback(pad, info, user_data):
         frame = cv2.cvtColor(frame, cv2.COLOR_RGB2BGR)
         user_data.set_frame(frame)
 
-    print(string_to_print)
+    #print(string_to_print)
     return Gst.PadProbeReturn.OK
 
 def test1():
